@@ -1,0 +1,7 @@
+node_modules/
+dist/
+animations/_synth/
+.env
+.env.local
+.DS_Store
+*.log
